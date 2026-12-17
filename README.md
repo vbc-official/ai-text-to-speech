@@ -50,22 +50,11 @@ Copy `skills/ai-text-to-speech/` into `~/.gemini/config/skills/`, `~/.claude/ski
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-text-to-speech/SKILL.md` and bilingual templates in `skills/ai-text-to-speech/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"Preparing narration scripts for podcasts, audiobooks, IVR systems, e-learning, or product demos"*
 - *"Fixing robotic cadence, mispronounced brand names, or awkward number/date readings in TTS engines"*
 - *"Generating valid SSML markup (<speak>, <break>, <emphasis>, <prosody>, <say-as>) for automated API pipelines"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
