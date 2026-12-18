@@ -1,7 +1,7 @@
 ---
 name: ai-text-to-speech
 description: >-
-  Use when applying AI Text to Speech: Prepare SSML-annotated voiceover scripts with phonetic pronunciation, pauses, and emotion tags. Chuẩn hóa kịch bản lồng tiếng với ký hiệu nhấn nhá, ngắt nghỉ và phát âm tự nhiên.
+  Use when you need to prepare SSML-annotated voiceover scripts with phonetic pronunciation, pauses, and emotion tags | Kích hoạt khi cần chuẩn hóa kịch bản lồng tiếng với ký hiệu nhấn nhá, ngắt nghỉ và phát âm tự nhiên.
 ---
 
 # AI Text to Speech
