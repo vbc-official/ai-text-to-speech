@@ -1,14 +1,7 @@
 ---
 name: ai-text-to-speech
-description: Prepare SSML-annotated voiceover scripts with phonetic pronunciation, pauses, and emotion tags. Chuẩn hóa kịch bản lồng tiếng với ký hiệu nhấn nhá, ngắt nghỉ và phát âm tự nhiên.
-metadata:
-  title: "AI Text to Speech"
-  group: "Global Bilingual"
-  target_users: "Creators, Developers, Podcasters / Nhà sáng tạo, Lập trình viên"
-  menu_categories:
-    - "Video & Audio"
-    - "Automation"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Text to Speech: Prepare SSML-annotated voiceover scripts with phonetic pronunciation, pauses, and emotion tags. Chuẩn hóa kịch bản lồng tiếng với ký hiệu nhấn nhá, ngắt nghỉ và phát âm tự nhiên.
 ---
 
 # AI Text to Speech

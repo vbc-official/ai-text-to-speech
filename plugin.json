@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-text-to-speech",
-  "homepage": "https://github.com/vbc-official/ai-text-to-speech",
+  "homepage": "https://github.com/vbc-official",
   "description": "Prepare SSML-annotated voiceover scripts with phonetic pronunciation, pauses, and emotion tags. Chuẩn hóa kịch bản lồng tiếng với ký hiệu nhấn nhá, ngắt nghỉ và phát âm tự nhiên. Target: Creators, Developers, Podcasters / Nhà sáng tạo, Lập trình viên.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
